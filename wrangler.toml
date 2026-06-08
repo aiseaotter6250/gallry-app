@@ -1,0 +1,13 @@
+name = "gallery-app"
+compatibility_date = "2026-06-08"
+
+# pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "gallery_db"
+database_name = "gallery-db"
+database_id = "f9917468-3388-49ae-9bd8-5412486d9ad7"
+
+[[r2_buckets]]
+bucket_name = "gallery-bucket"
+binding = "gallery_bucket"
